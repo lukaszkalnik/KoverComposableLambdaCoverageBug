@@ -20,6 +20,10 @@ The lambdas of an excluded method are excluded whether or not a test loaded the 
 
 ## Reproducer
 
+Project: https://github.com/lukaszkalnik/KoverComposableLambdaCoverageBug — `tools/run.sh base -PloadComposables` shows the leak,
+`tools/run.sh workaround -PloadComposables -PlambdasClass -PexcludeSingletons` the workaround. Each run lists the methods of the
+XML report in `results/<label>.txt`; the README lists all switches.
+
 Android library, AGP 9.5.3 (built-in Kotlin), Kotlin 2.5.0, Compose BOM 2026.12.00, Gradle 9.9.4, JDK 21, Kover 0.9.11 (IntelliJ engine
 1.0.765). Forcing the reporter to `intellij-coverage-reporter:1.0.777` on the buildscript classpath gives the same result.
 
@@ -94,6 +98,9 @@ class, and `Aggregator.mergeHits` skips `.ic` data of classes missing from the f
 Possible fixes: let method filters register the skipped method's lines as ignored (or let `mergeLines` skip lines unknown to the
 filtered structure of a class analysed with filters), and/or pass annotation excludes from the report filters to the test-time
 agent.
+
+The first fix belongs to the IntelliJ coverage engine, whose GitHub repository (JetBrains/intellij-coverage) doesn't take issues.
+Please forward that part to the engine's maintainers as needed.
 
 ## Workaround
 
