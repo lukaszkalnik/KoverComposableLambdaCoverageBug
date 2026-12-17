@@ -1,0 +1,15 @@
+# Kover: lambdas of `annotatedBy`-excluded composables leak into the report
+
+`tools/run.sh <label> [-P switches]` cleans, runs `:lib:koverXmlReportDebug` and lists every method of `repro.*` in the XML report
+(`results/<label>.txt`). Switches:
+
+- `-PloadComposables` — the plain JVM test loads `LambdasKt` and `MultilineLambdasKt`
+- `-Probolectric` — run `RenderTest`, which renders some composables with Robolectric
+- `-PlambdasClass` — compile with `-Xlambdas=class`
+- `-PexcludeSingletons` — add `classes("*.ComposableSingletons$*")` to the Kover excludes
+- `-Pjacoco` — `useJacoco()`
+- `-PengineVersion=<v>` — force `intellij-coverage-*` on the buildscript classpath (the reporter; the agent is shaded into
+  `kover-jvm-agent` and stays 1.0.765)
+- `-PkoverVersion=<v>` — Kover plugin version
+
+See `ISSUE_DRAFT.md`.

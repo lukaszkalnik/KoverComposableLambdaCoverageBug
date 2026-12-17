@@ -1,0 +1,13 @@
+CounterViewModel.neverCalled()V line=None LINE missed=1 covered=0
+CounterViewModel.increment()V line=None LINE missed=0 covered=1
+CounterViewModel.<init>()V line=None LINE missed=0 covered=3
+CounterViewModel$increment$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=None LINE missed=0 covered=1
+CounterViewModel$neverCalled$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=None LINE missed=1 covered=0
+LambdasKt.plainFunctionWithLambda(Ljava/util/List;)Ljava/util/List; line=None LINE missed=1 covered=0
+MultilineLambdasKt.MlOffset$lambda$0$0(ILandroidx/compose/ui/unit/Density;)Landroidx/compose/ui/unit/IntOffset; line=None LINE missed=2 covered=0
+MultilineLambdasKt.MlDrawWithContent$lambda$0$0(Landroidx/compose/ui/graphics/drawscope/ContentDrawScope;)Lkotlin/Unit; line=None LINE missed=2 covered=0
+MultilineLambdasKt.MlCallback$lambda$0$0(Lkotlin/jvm/functions/Function1;)Lkotlin/Unit; line=None LINE missed=1 covered=0
+MultilineLambdasKt.MlOnSizeChanged$lambda$3$0(Landroidx/compose/runtime/MutableState;Landroidx/compose/ui/unit/IntSize;)Lkotlin/Unit; line=None LINE missed=0 covered=1
+MultilineLambdasKt.getLocalFlag()Landroidx/compose/runtime/ProvidableCompositionLocal; line=None LINE missed=0 covered=1
+MultilineLambdasKt.MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit; line=None LINE missed=2 covered=0
+# 12 methods

@@ -1,0 +1,11 @@
+ComposableSingletons$MultilineLambdasKt.getLambda$1028158542$lib()Lkotlin/jvm/functions/Function2; line=None LINE missed=1 covered=0
+ComposableSingletons$MultilineLambdasKt.getLambda$-1498163156$lib()Lkotlin/jvm/functions/Function2; line=None LINE missed=1 covered=0
+CounterViewModel.neverCalled()V line=None LINE missed=1 covered=0
+CounterViewModel.increment()V line=None LINE missed=0 covered=1
+CounterViewModel.<init>()V line=None LINE missed=0 covered=3
+CounterViewModel$increment$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=None LINE missed=0 covered=1
+CounterViewModel$neverCalled$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=None LINE missed=1 covered=0
+LambdasKt.plainFunctionWithLambda(Ljava/util/List;)Ljava/util/List; line=None LINE missed=1 covered=0
+MultilineLambdasKt.getLocalFlag()Landroidx/compose/runtime/ProvidableCompositionLocal; line=None LINE missed=0 covered=1
+MultilineLambdasKt$LocalFlag$1.invoke()Ljava/lang/Boolean; line=None LINE missed=1 covered=0
+# 10 methods

@@ -1,0 +1,133 @@
+<?xml version="1.0" ?>
+<report name="Kover Gradle Plugin XML report for :lib">
+<package name="repro">
+<class name="repro/ComposableSingletons$MultilineLambdasKt" sourcefilename="MultilineLambdas.kt">
+<method name="getLambda$1028158542$lib" desc="()Lkotlin/jvm/functions/Function2;">
+<counter type="INSTRUCTION" missed="7" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<method name="getLambda$-1498163156$lib" desc="()Lkotlin/jvm/functions/Function2;">
+<counter type="INSTRUCTION" missed="7" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="14" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="0"/>
+<counter type="METHOD" missed="2" covered="0"/>
+</class>
+<class name="repro/CounterViewModel" sourcefilename="CounterViewModel.kt">
+<method name="neverCalled" desc="()V">
+<counter type="INSTRUCTION" missed="15" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<method name="increment" desc="()V">
+<counter type="INSTRUCTION" missed="0" covered="15"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="&lt;init&gt;" desc="()V">
+<counter type="INSTRUCTION" missed="0" covered="14"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="3"/>
+</method>
+<counter type="INSTRUCTION" missed="15" covered="29"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="4"/>
+<counter type="METHOD" missed="1" covered="2"/>
+</class>
+<class name="repro/CounterViewModel$increment$1" sourcefilename="CounterViewModel.kt">
+<method name="invokeSuspend" desc="(Ljava/lang/Object;)Ljava/lang/Object;">
+<counter type="INSTRUCTION" missed="0" covered="13"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+</method>
+<counter type="INSTRUCTION" missed="0" covered="13"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="0" covered="1"/>
+<counter type="METHOD" missed="0" covered="1"/>
+</class>
+<class name="repro/CounterViewModel$neverCalled$1" sourcefilename="CounterViewModel.kt">
+<method name="invokeSuspend" desc="(Ljava/lang/Object;)Ljava/lang/Object;">
+<counter type="INSTRUCTION" missed="13" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="13" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="repro/LambdasKt" sourcefilename="Lambdas.kt">
+<method name="plainFunctionWithLambda" desc="(Ljava/util/List;)Ljava/util/List;">
+<counter type="INSTRUCTION" missed="11" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="11" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="repro/MultilineLambdasKt" sourcefilename="MultilineLambdas.kt">
+<method name="getLocalFlag" desc="()Landroidx/compose/runtime/ProvidableCompositionLocal;">
+<counter type="INSTRUCTION" missed="8" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="8" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<class name="repro/MultilineLambdasKt$LocalFlag$1" sourcefilename="MultilineLambdas.kt">
+<method name="invoke" desc="()Ljava/lang/Boolean;">
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="2" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<sourcefile name="MultilineLambdas.kt">
+<line nr="24" mi="10" ci="0" mb="0" cb="0"/>
+<line nr="112" mi="7" ci="0" mb="0" cb="0"/>
+<line nr="113" mi="7" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="24" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="4" covered="0"/>
+</sourcefile>
+<sourcefile name="Lambdas.kt">
+<line nr="112" mi="11" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="11" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</sourcefile>
+<sourcefile name="CounterViewModel.kt">
+<line nr="9" mi="0" ci="2" mb="0" cb="0"/>
+<line nr="10" mi="0" ci="5" mb="0" cb="0"/>
+<line nr="11" mi="0" ci="7" mb="0" cb="0"/>
+<line nr="14" mi="0" ci="15" mb="0" cb="0"/>
+<line nr="15" mi="0" ci="13" mb="0" cb="0"/>
+<line nr="20" mi="15" ci="0" mb="0" cb="0"/>
+<line nr="21" mi="13" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="28" covered="42"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="5"/>
+</sourcefile>
+<counter type="INSTRUCTION" missed="63" covered="42"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="7" covered="5"/>
+<counter type="METHOD" missed="7" covered="3"/>
+<counter type="CLASS" missed="5" covered="2"/>
+</package>
+<counter type="INSTRUCTION" missed="63" covered="42"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="7" covered="5"/>
+<counter type="METHOD" missed="7" covered="3"/>
+<counter type="CLASS" missed="5" covered="2"/>
+</report>

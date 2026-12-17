@@ -1,0 +1,9 @@
+CounterViewModel.neverCalled()V line=None LINE missed=1 covered=0
+CounterViewModel.increment()V line=None LINE missed=0 covered=1
+CounterViewModel.<init>()V line=None LINE missed=0 covered=3
+CounterViewModel$increment$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=None LINE missed=0 covered=1
+CounterViewModel$neverCalled$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=None LINE missed=1 covered=0
+LambdasKt.plainFunctionWithLambda(Ljava/util/List;)Ljava/util/List; line=None LINE missed=0 covered=1
+MultilineLambdasKt.getLocalFlag()Landroidx/compose/runtime/ProvidableCompositionLocal; line=None LINE missed=0 covered=1
+MultilineLambdasKt$LocalFlag$1.invoke()Ljava/lang/Boolean; line=None LINE missed=1 covered=0
+# 8 methods
