@@ -60,6 +60,17 @@
 <counter type="LINE" missed="1" covered="0"/>
 <counter type="METHOD" missed="1" covered="0"/>
 </class>
+<class name="repro/IntProvider" sourcefilename="MultilineLambdas.kt">
+<method name="&lt;init&gt;" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="9" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
 <class name="repro/LambdasKt" sourcefilename="Lambdas.kt">
 <method name="plainFunctionWithLambda" desc="(Ljava/util/List;)Ljava/util/List;">
 <counter type="INSTRUCTION" missed="11" covered="0"/>
@@ -94,12 +105,14 @@
 <counter type="METHOD" missed="1" covered="0"/>
 </class>
 <sourcefile name="MultilineLambdas.kt">
-<line nr="24" mi="10" ci="0" mb="0" cb="0"/>
-<line nr="112" mi="7" ci="0" mb="0" cb="0"/>
-<line nr="113" mi="7" ci="0" mb="0" cb="0"/>
-<counter type="INSTRUCTION" missed="24" covered="0"/>
+<line nr="26" mi="10" ci="0" mb="0" cb="0"/>
+<line nr="114" mi="7" ci="0" mb="0" cb="0"/>
+<line nr="115" mi="7" ci="0" mb="0" cb="0"/>
+<line nr="143" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="144" mi="7" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="33" covered="0"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="4" covered="0"/>
+<counter type="LINE" missed="6" covered="0"/>
 </sourcefile>
 <sourcefile name="Lambdas.kt">
 <line nr="112" mi="11" ci="0" mb="0" cb="0"/>
@@ -119,15 +132,15 @@
 <counter type="BRANCH" missed="0" covered="0"/>
 <counter type="LINE" missed="2" covered="5"/>
 </sourcefile>
-<counter type="INSTRUCTION" missed="63" covered="42"/>
+<counter type="INSTRUCTION" missed="72" covered="42"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="7" covered="5"/>
-<counter type="METHOD" missed="7" covered="3"/>
-<counter type="CLASS" missed="5" covered="2"/>
+<counter type="LINE" missed="9" covered="5"/>
+<counter type="METHOD" missed="8" covered="3"/>
+<counter type="CLASS" missed="6" covered="2"/>
 </package>
-<counter type="INSTRUCTION" missed="63" covered="42"/>
+<counter type="INSTRUCTION" missed="72" covered="42"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="7" covered="5"/>
-<counter type="METHOD" missed="7" covered="3"/>
-<counter type="CLASS" missed="5" covered="2"/>
+<counter type="LINE" missed="9" covered="5"/>
+<counter type="METHOD" missed="8" covered="3"/>
+<counter type="CLASS" missed="6" covered="2"/>
 </report>

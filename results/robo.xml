@@ -44,6 +44,17 @@
 <counter type="LINE" missed="1" covered="0"/>
 <counter type="METHOD" missed="1" covered="0"/>
 </class>
+<class name="repro/IntProvider" sourcefilename="MultilineLambdas.kt">
+<method name="&lt;init&gt;" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="9" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
 <class name="repro/LambdasKt" sourcefilename="Lambdas.kt">
 <method name="plainFunctionWithLambda" desc="(Ljava/util/List;)Ljava/util/List;">
 <counter type="INSTRUCTION" missed="11" covered="0"/>
@@ -71,10 +82,20 @@
 <counter type="BRANCH" missed="0" covered="0"/>
 <counter type="LINE" missed="1" covered="0"/>
 </method>
+<method name="CapturingPreview$lambda$0$0$0$0" desc="(I)Lkotlin/Unit;">
+<counter type="INSTRUCTION" missed="1" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
 <method name="MlOnSizeChanged$lambda$3$0" desc="(Landroidx/compose/runtime/MutableState;Landroidx/compose/ui/unit/IntSize;)Lkotlin/Unit;">
 <counter type="INSTRUCTION" missed="0" covered="1"/>
 <counter type="BRANCH" missed="0" covered="0"/>
 <counter type="LINE" missed="0" covered="1"/>
+</method>
+<method name="CapturingPreview$lambda$0" desc="(ILandroidx/compose/runtime/Composer;I)Lkotlin/Unit;">
+<counter type="INSTRUCTION" missed="1" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
 </method>
 <method name="getLocalFlag" desc="()Landroidx/compose/runtime/ProvidableCompositionLocal;">
 <counter type="INSTRUCTION" missed="0" covered="8"/>
@@ -86,24 +107,37 @@
 <counter type="BRANCH" missed="0" covered="0"/>
 <counter type="LINE" missed="2" covered="0"/>
 </method>
-<counter type="INSTRUCTION" missed="7" covered="9"/>
+<method name="CapturingPreview$lambda$0$0" desc="(ILandroidx/compose/runtime/Composer;I)Lkotlin/Unit;">
+<counter type="INSTRUCTION" missed="4" covered="0"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="7" covered="2"/>
-<counter type="METHOD" missed="4" covered="2"/>
+<counter type="LINE" missed="4" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="13" covered="9"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="13" covered="2"/>
+<counter type="METHOD" missed="7" covered="2"/>
 </class>
 <sourcefile name="MultilineLambdas.kt">
-<line nr="24" mi="0" ci="8" mb="0" cb="0"/>
-<line nr="41" mi="0" ci="1" mb="0" cb="0"/>
-<line nr="50" mi="1" ci="0" mb="0" cb="0"/>
-<line nr="51" mi="1" ci="0" mb="0" cb="0"/>
-<line nr="60" mi="1" ci="0" mb="0" cb="0"/>
-<line nr="61" mi="1" ci="0" mb="0" cb="0"/>
-<line nr="70" mi="1" ci="0" mb="0" cb="0"/>
-<line nr="71" mi="1" ci="0" mb="0" cb="0"/>
-<line nr="91" mi="1" ci="0" mb="0" cb="0"/>
-<counter type="INSTRUCTION" missed="7" covered="9"/>
+<line nr="26" mi="0" ci="8" mb="0" cb="0"/>
+<line nr="43" mi="0" ci="1" mb="0" cb="0"/>
+<line nr="52" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="53" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="62" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="63" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="72" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="73" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="93" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="130" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="131" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="132" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="134" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="135" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="136" mi="1" ci="0" mb="0" cb="0"/>
+<line nr="143" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="144" mi="7" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="22" covered="9"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="7" covered="2"/>
+<counter type="LINE" missed="15" covered="2"/>
 </sourcefile>
 <sourcefile name="Lambdas.kt">
 <line nr="112" mi="11" ci="0" mb="0" cb="0"/>
@@ -123,15 +157,15 @@
 <counter type="BRANCH" missed="0" covered="0"/>
 <counter type="LINE" missed="2" covered="5"/>
 </sourcefile>
-<counter type="INSTRUCTION" missed="46" covered="51"/>
+<counter type="INSTRUCTION" missed="61" covered="51"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="10" covered="7"/>
-<counter type="METHOD" missed="7" covered="5"/>
-<counter type="CLASS" missed="2" covered="3"/>
+<counter type="LINE" missed="18" covered="7"/>
+<counter type="METHOD" missed="11" covered="5"/>
+<counter type="CLASS" missed="3" covered="3"/>
 </package>
-<counter type="INSTRUCTION" missed="46" covered="51"/>
+<counter type="INSTRUCTION" missed="61" covered="51"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="10" covered="7"/>
-<counter type="METHOD" missed="7" covered="5"/>
-<counter type="CLASS" missed="2" covered="3"/>
+<counter type="LINE" missed="18" covered="7"/>
+<counter type="METHOD" missed="11" covered="5"/>
+<counter type="CLASS" missed="3" covered="3"/>
 </report>

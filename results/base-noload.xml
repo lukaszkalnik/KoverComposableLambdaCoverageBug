@@ -44,6 +44,17 @@
 <counter type="LINE" missed="1" covered="0"/>
 <counter type="METHOD" missed="1" covered="0"/>
 </class>
+<class name="repro/IntProvider" sourcefilename="MultilineLambdas.kt">
+<method name="&lt;init&gt;" desc="()V">
+<counter type="INSTRUCTION" missed="9" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="9" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="2" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
 <class name="repro/LambdasKt" sourcefilename="Lambdas.kt">
 <method name="plainFunctionWithLambda" desc="(Ljava/util/List;)Ljava/util/List;">
 <counter type="INSTRUCTION" missed="11" covered="0"/>
@@ -55,6 +66,25 @@
 <counter type="LINE" missed="1" covered="0"/>
 <counter type="METHOD" missed="1" covered="0"/>
 </class>
+<class name="repro/MultilineLambdasKt" sourcefilename="MultilineLambdas.kt">
+<method name="getLocalFlag" desc="()Landroidx/compose/runtime/ProvidableCompositionLocal;">
+<counter type="INSTRUCTION" missed="8" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="8" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
+<sourcefile name="MultilineLambdas.kt">
+<line nr="26" mi="8" ci="0" mb="0" cb="0"/>
+<line nr="143" mi="2" ci="0" mb="0" cb="0"/>
+<line nr="144" mi="7" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="17" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="3" covered="0"/>
+</sourcefile>
 <sourcefile name="Lambdas.kt">
 <line nr="112" mi="11" ci="0" mb="0" cb="0"/>
 <counter type="INSTRUCTION" missed="11" covered="0"/>
@@ -73,15 +103,15 @@
 <counter type="BRANCH" missed="0" covered="0"/>
 <counter type="LINE" missed="2" covered="5"/>
 </sourcefile>
-<counter type="INSTRUCTION" missed="39" covered="42"/>
+<counter type="INSTRUCTION" missed="56" covered="42"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="3" covered="5"/>
-<counter type="METHOD" missed="3" covered="3"/>
-<counter type="CLASS" missed="2" covered="2"/>
+<counter type="LINE" missed="6" covered="5"/>
+<counter type="METHOD" missed="5" covered="3"/>
+<counter type="CLASS" missed="4" covered="2"/>
 </package>
-<counter type="INSTRUCTION" missed="39" covered="42"/>
+<counter type="INSTRUCTION" missed="56" covered="42"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="3" covered="5"/>
-<counter type="METHOD" missed="3" covered="3"/>
-<counter type="CLASS" missed="2" covered="2"/>
+<counter type="LINE" missed="6" covered="5"/>
+<counter type="METHOD" missed="5" covered="3"/>
+<counter type="CLASS" missed="4" covered="2"/>
 </report>
