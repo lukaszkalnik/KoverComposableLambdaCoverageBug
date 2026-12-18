@@ -2,7 +2,7 @@
 
 > Filed as https://youtrack.jetbrains.com/issue/IDEA-397392 (summary: this heading, description: everything below this note).
 
-**Project:** IDEA · **Subsystem:** Java. Code Coverage · Related to IDEA-397382 (a different cause and fix) and Kotlin/kotlinx-kover#847
+**Project:** IDEA · **Subsystem:** Java. Code Coverage · Related to IDEA-397382 (a different cause and fix) · Kover issues: [Kotlin/kotlinx-kover#848](https://github.com/Kotlin/kotlinx-kover/issues/848) (this case), [Kotlin/kotlinx-kover#847](https://github.com/Kotlin/kotlinx-kover/issues/847)
 
 **Affected engine versions:** intellij-coverage 1.0.765 (through Kover 0.9.11); the same with the reporter forced to 1.0.777, the latest release (`results/engine777.xml`).
 
