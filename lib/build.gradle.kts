@@ -43,6 +43,15 @@ kover {
     }
 }
 
+// -PlocalEngine: run the tests with kover-jvm-agent 0.9.11-patched from Maven local (see README)
+if (providers.gradleProperty("localEngine").isPresent) {
+    configurations.configureEach {
+        resolutionStrategy.eachDependency {
+            if (requested.group == "org.jetbrains.kotlinx" && requested.name == "kover-jvm-agent") useVersion("${requested.version}-patched")
+        }
+    }
+}
+
 dependencies {
     implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.ui:ui")
