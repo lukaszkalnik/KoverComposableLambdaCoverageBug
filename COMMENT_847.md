@@ -1,4 +1,6 @@
-# Comment on Kotlin/kotlinx-kover#847 (draft, not posted)
+# Comment on Kotlin/kotlinx-kover#847
+
+> Posted as https://github.com/Kotlin/kotlinx-kover/issues/847#issuecomment-7838909941 on 2026-12-18 (body: everything below this note).
 
 ## How the lambda lines get back into the report
 

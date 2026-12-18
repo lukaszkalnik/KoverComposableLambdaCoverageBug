@@ -1,4 +1,6 @@
-# Comment on IDEA-397382 (draft, not posted)
+# Comment on IDEA-397382
+
+> Posted as a comment on https://youtrack.jetbrains.com/issue/IDEA-397382 on 2026-12-18 (text: everything below this note).
 
 A step-by-step trace for one method of the reproducer, from the 1.0.765 sources and the reproducer's bytecode, confirmed with a debugger attached to the Kover report build. The tracer is `tools/jdi/KoverMergeTracer.java` in the reproducer; its output is `results/trace-base.txt` (https://github.com/lukaszkalnik/KoverComposableLambdaCoverageBug/blob/main/results/trace-base.txt).
 
