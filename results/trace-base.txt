@@ -1,0 +1,37 @@
+01 attached to port 5005, tracing repro.MultilineLambdasKt / MlGraphicsLayer*
+02 Aggregator.getProjectData: start
+03 KotlinLocalFunctionInsideIgnoredMethodFilter.shouldIgnore(MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V) returned false
+04 KotlinLocalFunctionInsideIgnoredMethodFilter.shouldIgnore(MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit;) returned true
+05 KotlinLocalFunctionInsideIgnoredMethodFilter.shouldIgnore(MlGraphicsLayer$lambda$1(FILandroidx/compose/runtime/Composer;I)Lkotlin/Unit;) returned true
+06 ProjectContext.addIgnoredLines(repro.MultilineLambdasKt, [29, 30, 31, 32, 34, 38, 39, 40, 41, 42, 46, 49, 50, 51, 56, 59, 60, 61, 66, 69, 70, 71, 76, 79, 80, 81, 87, 90, 91, 92, 96, 100, 101, 102, 103, 104, 107, 108, 109, 113, 114, 124, 128, 129, 141, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 224, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243])
+07 ProjectContext.dropIgnoredLines(ClassData#27859, [29, 30, 31, 32, 34, 38, 39, 40, 41, 42, 46, 49, 50, 51, 56, 59, 60, 61, 66, 69, 70, 71, 76, 79, 80, 81, 87, 90, 91, 92, 96, 100, 101, 102, 103, 104, 107, 108, 109, 113, 114, 124, 128, 129, 141, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 224, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243])
+      lines before: 
+        56 hits=0 MlOffset(ILandroidx/compose/runtime/Composer;I)V
+        59 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        60 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        61 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        66 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        69 hits=0 MlDrawWithContent(Landroidx/compose/runtime/Composer;I)V
+        70 hits=0 MlDrawWithContent(Landroidx/compose/runtime/Composer;I)V
+08 ProjectContext.dropIgnoredLines(ClassData#27925, [29, 30, 31, 32, 34, 38, 39, 40, 41, 42, 46, 49, 50, 51, 56, 59, 60, 61, 66, 69, 70, 71, 76, 79, 80, 81, 87, 90, 91, 92, 96, 100, 101, 102, 103, 104, 107, 108, 109, 113, 114, 124, 128, 129, 141, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 224, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243])
+      lines before: 
+        56 hits=0 MlOffset(ILandroidx/compose/runtime/Composer;I)V
+        59 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        60 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        61 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        62 hits=0 MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit;
+        63 hits=0 MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit;
+        66 hits=0 MlGraphicsLayer(FLandroidx/compose/runtime/Composer;I)V
+        69 hits=0 MlDrawWithContent(Landroidx/compose/runtime/Composer;I)V
+        70 hits=0 MlDrawWithContent(Landroidx/compose/runtime/Composer;I)V
+09 Aggregator.mergeHits: merging a binary report into the filtered structure
+10 ClassData#27859.mergeLines(agent data)
+      structure before: (none in lines 55-70)
+      agent data:       
+        62 hits=0 MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit;
+        63 hits=0 MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit;
+11 ClassData#27859.mergeLines returned
+      structure after:  
+        62 hits=0 MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit;
+        63 hits=0 MlGraphicsLayer$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit;
+12 VM disconnected
