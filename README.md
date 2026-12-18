@@ -12,4 +12,5 @@
   `kover-jvm-agent` and stays 1.0.765)
 - `-PkoverVersion=<v>` — Kover plugin version
 
-See `ISSUE_DRAFT.md`.
+Reported as https://github.com/Kotlin/kotlinx-kover/issues/847 (text in `ISSUE_DRAFT.md`) and, for the coverage engine, as
+https://youtrack.jetbrains.com/issue/IDEA-397382 (text in `YOUTRACK_DRAFT.md`).

@@ -1,5 +1,7 @@
 # Lambdas inside methods excluded by `annotatedBy` reappear in the report when a test loads the class
 
+> Filed as https://github.com/Kotlin/kotlinx-kover/issues/847 (title: this heading, body: everything below this note).
+
 ## Describe the bug
 
 With `filters { excludes { annotatedBy("*Composable*") } }`, Kotlin lambdas compiled as `private static final Foo$lambda$…` methods (the default `-Xlambdas=indy`) inside an excluded `@Composable` function show up in the report as uncovered, but only:
@@ -78,7 +80,7 @@ A lambda compiled as a class (`-Xlambdas=class`) is not affected: `FilteredMetho
 
 Possible fixes: let method filters register the skipped method's lines as ignored (or let `mergeLines` skip lines unknown to the filtered structure of a class analysed with filters), and/or pass annotation excludes from the report filters to the test-time agent.
 
-The first fix belongs to the IntelliJ coverage engine, whose GitHub repository (JetBrains/intellij-coverage) doesn't take issues. Please forward that part to the engine's maintainers as needed.
+The first fix belongs to the IntelliJ coverage engine, whose GitHub repository (JetBrains/intellij-coverage) doesn't take issues. I reported that part in YouTrack as [IDEA-397382](https://youtrack.jetbrains.com/issue/IDEA-397382/Reporter-lines-of-Kotlin-local-functions-inside-an-annotation-excluded-method-come-back-when-agent-data-is-merged).
 
 ## Workaround
 
