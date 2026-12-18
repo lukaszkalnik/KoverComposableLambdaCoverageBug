@@ -2,6 +2,8 @@
 
 > Filed as https://github.com/Kotlin/kotlinx-kover/issues/848 (title: this heading, body: everything below this note).
 
+**This is an engine bug, with nothing to change in Kover:** the fix belongs in the IntelliJ coverage engine, reported as [IDEA-397392](https://youtrack.jetbrains.com/issue/IDEA-397392). For Kover it is only a matter of updating to an engine version with the fix. This issue tracks that, for Kover users who run into it.
+
 ## Describe the bug
 
 With `filters { excludes { annotatedBy("*Composable*") } }`, a composable with an inline class parameter, e.g. `Dp`, `Offset` or `Color`, isn't fully excluded. Kotlin compiles it with a mangled name such as `MangledLambdas-8Feqmps` and its lambdas as `MangledLambdas_8Feqmps$lambda$0$0`, with `_` instead of `-`. The report then contains:
@@ -52,10 +54,8 @@ with lines 21 and 22 (the `graphicsLayer` body) and line 24 (the `drawBehind` li
 
 ## Cause
 
-In the engine's `KotlinLocalFunctionInsideIgnoredMethodFilter`, which cuts the lambda's name at each `$` and asks `FilteredMethodStorage.isMethodNameRegistered` whether that prefix is an excluded method: the prefix is `MangledLambdas_8Feqmps`, the excluded method is registered as `MangledLambdas-8Feqmps`. So the lambdas are never skipped, and a line they share with the composable is taken off its ignored lines again. Reported to the engine as [IDEA-397392](https://youtrack.jetbrains.com/issue/IDEA-397392).
+In the engine's `KotlinLocalFunctionInsideIgnoredMethodFilter`, which cuts the lambda's name at each `$` and asks `FilteredMethodStorage.isMethodNameRegistered` whether that prefix is an excluded method: the prefix is `MangledLambdas_8Feqmps`, the excluded method is registered as `MangledLambdas-8Feqmps`. So the lambdas are never skipped, and a line they share with the composable is taken off its ignored lines again. Kover only passes the `annotatedBy` patterns to the engine, which makes this decision on its own, so the fix belongs in the engine: [IDEA-397392](https://youtrack.jetbrains.com/issue/IDEA-397392).
 
 ## Workaround
 
 The one from #847 helps here as well: with `-Xlambdas=class` and `classes("*.ComposableSingletons\$*")`, neither the lambdas nor the composable are reported (`results/workaround.xml`). It changes the bytecode of the whole module, though.
-
-In a real project (an Android SDK module), a cleanup of the XML report removed 74 methods for #847; handling this case as well raised that to 90.
