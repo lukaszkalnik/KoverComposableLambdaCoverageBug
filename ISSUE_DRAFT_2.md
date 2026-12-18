@@ -1,6 +1,6 @@
 # Lambdas of an `annotatedBy`-excluded function with an inline class parameter are reported, and so is the function
 
-> Draft, not filed. Title: this heading, body: everything below this note.
+> Filed as https://github.com/Kotlin/kotlinx-kover/issues/848 (title: this heading, body: everything below this note).
 
 ## Describe the bug
 
@@ -52,7 +52,7 @@ with lines 21 and 22 (the `graphicsLayer` body) and line 24 (the `drawBehind` li
 
 ## Cause
 
-In the engine's `KotlinLocalFunctionInsideIgnoredMethodFilter`, which cuts the lambda's name at each `$` and asks `FilteredMethodStorage.isMethodNameRegistered` whether that prefix is an excluded method: the prefix is `MangledLambdas_8Feqmps`, the excluded method is registered as `MangledLambdas-8Feqmps`. So the lambdas are never skipped, and a line they share with the composable is taken off its ignored lines again. Reported to the engine as IDEA-XXXXXX.
+In the engine's `KotlinLocalFunctionInsideIgnoredMethodFilter`, which cuts the lambda's name at each `$` and asks `FilteredMethodStorage.isMethodNameRegistered` whether that prefix is an excluded method: the prefix is `MangledLambdas_8Feqmps`, the excluded method is registered as `MangledLambdas-8Feqmps`. So the lambdas are never skipped, and a line they share with the composable is taken off its ignored lines again. Reported to the engine as [IDEA-397392](https://youtrack.jetbrains.com/issue/IDEA-397392).
 
 ## Workaround
 

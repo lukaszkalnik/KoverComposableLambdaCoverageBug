@@ -13,4 +13,6 @@
 - `-PkoverVersion=<v>` — Kover plugin version
 
 Reported as https://github.com/Kotlin/kotlinx-kover/issues/847 (text in `ISSUE_DRAFT.md`) and, for the coverage engine, as
-https://youtrack.jetbrains.com/issue/IDEA-397382 (text in `YOUTRACK_DRAFT.md`).
+https://youtrack.jetbrains.com/issue/IDEA-397382 (text in `YOUTRACK_DRAFT.md`). The lambdas of a composable with a mangled name
+(`MangledLambdas.kt`) are reported as https://github.com/Kotlin/kotlinx-kover/issues/848 (text in `ISSUE_DRAFT_2.md`) and
+https://youtrack.jetbrains.com/issue/IDEA-397392 (text in `YOUTRACK_DRAFT_2.md`).
