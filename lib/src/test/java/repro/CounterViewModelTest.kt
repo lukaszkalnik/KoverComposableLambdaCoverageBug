@@ -29,6 +29,7 @@ class CounterViewModelTest {
             assertEquals(1, MARKER)
             requireNotNull(LocalFlag)
             assertEquals(listOf(2), plainFunctionWithLambda(listOf(1)))
+            assertEquals(1, mangledMarker)
         }
     }
 }

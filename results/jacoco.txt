@@ -23,6 +23,10 @@ CounterViewModel.getCount()Lkotlinx/coroutines/flow/StateFlow; line=11 LINE miss
 CounterViewModel.increment()V line=14 LINE missed=0 covered=2
 CounterViewModel.neverCalled()V line=20 LINE missed=2 covered=0
 LambdasKt$LaunchedEffectLambda$1$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=66 LINE missed=6 covered=0
+MangledLambdasKt.getMangledMarker()I line=12 LINE missed=0 covered=1
+MangledLambdasKt.MangledLambdas_8Feqmps$lambda$0$0(FLandroidx/compose/ui/graphics/GraphicsLayerScope;)Lkotlin/Unit; line=21 LINE missed=3 covered=0
+MangledLambdasKt.MangledLambdas_8Feqmps$lambda$1$0(Landroidx/compose/ui/graphics/drawscope/DrawScope;)Lkotlin/Unit; line=24 LINE missed=1 covered=0
+MangledLambdasKt.<clinit>()V line=12 LINE missed=0 covered=1
 IntProvider.<init>()V line=143 LINE missed=2 covered=0
 IntProvider.getValues()Lkotlin/sequences/Sequence; line=144 LINE missed=1 covered=0
 LambdasKt.LaunchedEffectLambda(Landroidx/compose/runtime/Composer;I)V line=64 LINE missed=4 covered=0
@@ -40,4 +44,4 @@ LambdasKt.Child$lambda$0$0$0()Lkotlin/Unit; line=98 LINE missed=1 covered=0
 LambdasKt.Child$lambda$0$0(Lkotlin/jvm/functions/Function0;Landroidx/compose/ui/unit/Density;)Landroidx/compose/ui/unit/IntOffset; line=98 LINE missed=1 covered=0
 LambdasKt.AllPreview$lambda$0$0$0(I)Lkotlin/Unit; line=105 LINE missed=1 covered=0
 MultilineLambdasKt$MlLaunchedEffect$1$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=81 LINE missed=5 covered=0
-# 42 methods
+# 46 methods

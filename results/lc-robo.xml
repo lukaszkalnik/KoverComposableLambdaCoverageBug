@@ -82,6 +82,17 @@
 <counter type="LINE" missed="1" covered="0"/>
 <counter type="METHOD" missed="1" covered="0"/>
 </class>
+<class name="repro/MangledLambdasKt" sourcefilename="MangledLambdas.kt">
+<method name="getMangledMarker" desc="()I">
+<counter type="INSTRUCTION" missed="3" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+</method>
+<counter type="INSTRUCTION" missed="3" covered="0"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="1" covered="0"/>
+<counter type="METHOD" missed="1" covered="0"/>
+</class>
 <class name="repro/MultilineLambdasKt" sourcefilename="MultilineLambdas.kt">
 <method name="getLocalFlag" desc="()Landroidx/compose/runtime/ProvidableCompositionLocal;">
 <counter type="INSTRUCTION" missed="0" covered="8"/>
@@ -132,15 +143,21 @@
 <counter type="BRANCH" missed="0" covered="0"/>
 <counter type="LINE" missed="2" covered="5"/>
 </sourcefile>
-<counter type="INSTRUCTION" missed="64" covered="50"/>
+<sourcefile name="MangledLambdas.kt">
+<line nr="12" mi="3" ci="0" mb="0" cb="0"/>
+<counter type="INSTRUCTION" missed="3" covered="0"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="8" covered="6"/>
-<counter type="METHOD" missed="7" covered="4"/>
-<counter type="CLASS" missed="5" covered="3"/>
+<counter type="LINE" missed="1" covered="0"/>
+</sourcefile>
+<counter type="INSTRUCTION" missed="67" covered="50"/>
+<counter type="BRANCH" missed="0" covered="0"/>
+<counter type="LINE" missed="9" covered="6"/>
+<counter type="METHOD" missed="8" covered="4"/>
+<counter type="CLASS" missed="6" covered="3"/>
 </package>
-<counter type="INSTRUCTION" missed="64" covered="50"/>
+<counter type="INSTRUCTION" missed="67" covered="50"/>
 <counter type="BRANCH" missed="0" covered="0"/>
-<counter type="LINE" missed="8" covered="6"/>
-<counter type="METHOD" missed="7" covered="4"/>
-<counter type="CLASS" missed="5" covered="3"/>
+<counter type="LINE" missed="9" covered="6"/>
+<counter type="METHOD" missed="8" covered="4"/>
+<counter type="CLASS" missed="6" covered="3"/>
 </report>

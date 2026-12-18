@@ -3,7 +3,7 @@
 `tools/run.sh <label> [-P switches]` cleans, runs `:lib:koverXmlReportDebug` and lists every method of `repro.*` in the XML report
 (`results/<label>.txt`). Switches:
 
-- `-PloadComposables` — the plain JVM test loads `LambdasKt` and `MultilineLambdasKt`
+- `-PloadComposables` — the plain JVM test loads `LambdasKt`, `MultilineLambdasKt` and `MangledLambdasKt`
 - `-Probolectric` — run `RenderTest`, which renders some composables with Robolectric
 - `-PlambdasClass` — compile with `-Xlambdas=class`
 - `-PexcludeSingletons` — add `classes("*.ComposableSingletons$*")` to the Kover excludes

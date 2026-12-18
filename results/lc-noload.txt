@@ -7,6 +7,7 @@ CounterViewModel$increment$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 CounterViewModel$neverCalled$1.invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object; line=None LINE missed=1 covered=0
 IntProvider.<init>()V line=None LINE missed=2 covered=0
 LambdasKt.plainFunctionWithLambda(Ljava/util/List;)Ljava/util/List; line=None LINE missed=1 covered=0
+MangledLambdasKt.getMangledMarker()I line=None LINE missed=1 covered=0
 MultilineLambdasKt.getLocalFlag()Landroidx/compose/runtime/ProvidableCompositionLocal; line=None LINE missed=1 covered=0
 MultilineLambdasKt$LocalFlag$1.invoke()Ljava/lang/Boolean; line=None LINE missed=1 covered=0
-# 11 methods
+# 12 methods
