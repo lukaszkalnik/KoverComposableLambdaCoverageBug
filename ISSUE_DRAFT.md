@@ -19,7 +19,7 @@ The lambdas of an excluded method are excluded whether or not a test loaded the 
 
 Project: https://github.com/lukaszkalnik/KoverComposableLambdaCoverageBug — `tools/run.sh base -PloadComposables` shows the leak, `tools/run.sh workaround -PloadComposables -PlambdasClass -PexcludeSingletons` the workaround. Each run lists the methods of the XML report in `results/<label>.txt`; the README lists all switches.
 
-Android library, AGP 9.5.3 (built-in Kotlin), Kotlin 2.5.0, Compose BOM 2026.12.00, Gradle 9.9.4, JDK 21, Kover 0.9.11 (IntelliJ engine 1.0.765). Forcing the reporter to `intellij-coverage-reporter:1.0.777` on the buildscript classpath gives the same result.
+Android library, AGP 9.5.3 (built-in Kotlin), Kotlin 2.5.0, Compose BOM 2026.12.00, Gradle 9.9.4, JDK 21, Kover 0.9.11 (IntelliJ engine 1.0.765). With all engine classes at 1.0.777, the latest release, the result is the same. Kover ships the engine inside `kover-jvm-agent`, which also sits on the buildscript classpath, so that check needs a copy of this jar with the 1.0.777 classes; see the reproducer's README.
 
 ```kotlin
 kover {

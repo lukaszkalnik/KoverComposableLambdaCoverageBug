@@ -35,7 +35,7 @@ fun MangledLambdas(size: Dp) {               // compiled as MangledLambdas-8Feqm
 }
 ```
 
-Same versions as #847: Kover 0.9.11 (IntelliJ engine 1.0.765), AGP 9.5.3, Kotlin 2.5.0, Compose BOM 2026.12.00. Forcing the reporter to `intellij-coverage-reporter:1.0.777` gives the same result.
+Same versions as #847: Kover 0.9.11 (IntelliJ engine 1.0.765), AGP 9.5.3, Kotlin 2.5.0, Compose BOM 2026.12.00. With all engine classes at 1.0.777, the latest release, the result is the same. Kover ships the engine inside `kover-jvm-agent`, which also sits on the buildscript classpath, so that check needs a copy of this jar with the 1.0.777 classes; see the reproducer's README.
 
 ## Actual behavior
 

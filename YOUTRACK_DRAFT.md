@@ -4,7 +4,7 @@
 
 **Project:** IDEA · **Subsystem:** Java. Code Coverage · Forwarded from https://github.com/Kotlin/kotlinx-kover/issues/847
 
-**Affected engine versions:** intellij-coverage-reporter 1.0.765 and 1.0.777 (the latest release; the agent stayed 1.0.765, as Kover shades it). IntelliJ IDEA 2026.3.2 (IU-263.9005.84) bundles the same engine classes as 1.0.777 (`ClassData`, `InstrumentationVisitor` and `KotlinLocalFunctionInsideIgnoredMethodFilter` are byte-identical), but the bug was not tested with the IDE's own coverage runner.
+**Affected engine versions:** intellij-coverage 1.0.765 (through Kover 0.9.11) and 1.0.777, the latest release, with all engine classes of the agent and the reporter at that version (`results/engine777-full-load.xml`). IntelliJ IDEA 2026.3.2 (IU-263.9005.84) bundles the same engine classes as 1.0.777 (`ClassData`, `InstrumentationVisitor` and `KotlinLocalFunctionInsideIgnoredMethodFilter` are byte-identical), but the bug was not tested with the IDE's own coverage runner.
 
 ## Problem
 
@@ -14,7 +14,7 @@ This is how Kover uses the engine: its test-time agent gets class excludes only,
 
 ## Reproducer
 
-https://github.com/lukaszkalnik/KoverComposableLambdaCoverageBug (Android library; Kover 0.9.11 with engine 1.0.765; the same result with the reporter forced to 1.0.777). `tools/run.sh base -PloadComposables` shows the leak; `results/base.txt` lists the leaked methods, e.g.:
+https://github.com/lukaszkalnik/KoverComposableLambdaCoverageBug (Android library; Kover 0.9.11 with engine 1.0.765; the same result with all engine classes at 1.0.777). `tools/run.sh base -PloadComposables` shows the leak; `results/base.txt` lists the leaked methods, e.g.:
 
 ```kotlin
 @Composable
